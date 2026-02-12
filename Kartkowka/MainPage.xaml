@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Kartkowka.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label
+                BackgroundColor="MediumSeaGreen"
+                FontSize="Large"
+                Text="Przelicznik walut">
+            </Label>
+            <Entry
+                x:Name="AmonutLabel"
+                Keyboard="Numeric"
+                Placeholder="Wpisz Kwotę: "
+                VerticalOptions="CenterAndExpand">
+                
+            </Entry>
+            <Picker x:Name="WalutaZrodlowa">
+                <Picker.Items >
+                    <x:String>PLN</x:String>
+                    <x:String>EUR</x:String>
+                    <x:String>USD</x:String>
+                    <x:String>GBP</x:String>
+                </Picker.Items>
+            </Picker>
+            <Picker x:Name="WalutaDocelowa">
+                <Picker.Items >
+                    <x:String>PLN</x:String>
+                    <x:String>EUR</x:String>
+                    <x:String>USD</x:String>
+                    <x:String>GBP</x:String>
+                </Picker.Items>
+            </Picker>
+            <Button
+                VerticalOptions="Center"
+                Text="Przelicz"
+                Clicked="calculate">
+            </Button>
+            <VerticalStackLayout
+                VerticalOptions="CenterAndExpand"
+                HorizontalOptions="Center">
+                
+            <Label
+                x:Name="ResultLabel"
+                VerticalOptions="Center">
+            </Label>
+            <Label
+                x:Name="ErrorLabel"
+                VerticalOptions="Center">
+            </Label>
+                <Label
+                    Text="Autor Kacper">
+                    
+                </Label>
+            </VerticalStackLayout>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
